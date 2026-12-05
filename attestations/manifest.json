@@ -7,33 +7,42 @@
   "note": "Rolling public window of the most recent attestations, updated continuously. Full daily logs are archived permanently as GitHub Release assets (see fullArchive).",
   "fullArchive": "https://github.com/KnightsbridgeAIQ/kxco-attestations/releases",
   "keyHistory": "https://raw.githubusercontent.com/KnightsbridgeAIQ/kxco-attestations/main/attestations/validator-keys.json",
-  "updatedAt": "2026-12-04T23:50:57.128Z",
+  "updatedAt": "2026-12-05T00:01:05.785Z",
   "nodes": [
+    {
+      "validatorIndex": 1,
+      "pqcAddress": "0x47fb5302554dcd73e51f0de27e9537ab353e54ec",
+      "algorithm": "ML-DSA-87",
+      "latestBlock": "0x72dcc1",
+      "latestHash": "0x4b128f66b4652f57a1bfd27795181fac8d454c9b047059ced1f9bb7dd04a61d2",
+      "attestationsInCurrentLog": 304,
+      "chainId": 1111111
+    },
     {
       "validatorIndex": 2,
       "pqcAddress": "0x72b5c6d531871c41a1ffedf6f2398329304a1b09",
       "algorithm": "ML-DSA-87",
-      "latestBlock": "0x72db94",
-      "latestHash": "0x6ea145cab0bab7d7551c2572e7e4e63a30a77b2463a2e0afc3dc925bd2823441",
-      "attestationsInCurrentLog": 43184,
+      "latestBlock": "0x72dcc4",
+      "latestHash": "0x490bc5f344b5ec08febf55247b52279f4ba93e1a1f1335ea9e741dfc7fa8d4c8",
+      "attestationsInCurrentLog": 289,
       "chainId": 1111111
     },
     {
       "validatorIndex": 3,
       "pqcAddress": "0x80c1cd3f9b91ce02aa76ee5cf27ef1a010f0bb46",
       "algorithm": "ML-DSA-87",
-      "latestBlock": "0x72db91",
-      "latestHash": "0x427e83b23ce72afee2dec25a67c562c24caf8e4cc938cf63cd707b0f37fe805f",
-      "attestationsInCurrentLog": 43166,
+      "latestBlock": "0x72dcc9",
+      "latestHash": "0xb12eec64d7bcd31b3a7591cf3f9e6e69eb1c6c300385c55fdc960f48cb0404f2",
+      "attestationsInCurrentLog": 274,
       "chainId": 1111111
     },
     {
       "validatorIndex": 4,
       "pqcAddress": "0xbbf2f20486d3e8f305a3a72a3c78230d2a498fd5",
       "algorithm": "ML-DSA-87",
-      "latestBlock": "0x72db98",
-      "latestHash": "0x45ff04c5be0db74581bc08e3ba399b60a8c2a70d79962815e2849a5ae5d64e1a",
-      "attestationsInCurrentLog": 43148,
+      "latestBlock": "0x72dcc8",
+      "latestHash": "0xb2fe00e3f3879870982bb3b93d87c8f2d70cf6018919e2513b5940b7e0505f5c",
+      "attestationsInCurrentLog": 259,
       "chainId": 1111111
     }
   ]
