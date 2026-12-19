@@ -7,42 +7,42 @@
   "note": "Rolling public window of the most recent attestations, updated continuously. Full daily logs are archived permanently as GitHub Release assets (see fullArchive).",
   "fullArchive": "https://github.com/KnightsbridgeAIQ/kxco-attestations/releases",
   "keyHistory": "https://raw.githubusercontent.com/KnightsbridgeAIQ/kxco-attestations/main/attestations/validator-keys.json",
-  "updatedAt": "2026-12-19T00:20:07.166Z",
+  "updatedAt": "2026-12-19T00:30:13.177Z",
   "nodes": [
     {
       "validatorIndex": 1,
       "pqcAddress": "0x47fb5302554dcd73e51f0de27e9537ab353e54ec",
       "algorithm": "ML-DSA-87",
-      "latestBlock": "0x7c197d",
-      "latestHash": "0x9e4bfa399a57612c25c4b086101cc34646e1d7f49cec2db254d06d653e14e45a",
-      "attestationsInCurrentLog": 881,
+      "latestBlock": "0x7c1aad",
+      "latestHash": "0xa8eef98e25d927d41ec2e481d9d0c1cb49c09ac4ab519ecb2cd44b0f81e18d39",
+      "attestationsInCurrentLog": 1185,
       "chainId": 1111111
     },
     {
       "validatorIndex": 2,
       "pqcAddress": "0x72b5c6d531871c41a1ffedf6f2398329304a1b09",
       "algorithm": "ML-DSA-87",
-      "latestBlock": "0x7c1980",
-      "latestHash": "0xb2c63c162a11d473fbf982d169d95d78d823c29cce440415a0fe62c4a7b71da9",
-      "attestationsInCurrentLog": 858,
+      "latestBlock": "0x7c1ab0",
+      "latestHash": "0x42c45ed49e85dffb31fb9d76812d55e2770748bea7f1337708fa204ed5d7406d",
+      "attestationsInCurrentLog": 1162,
       "chainId": 1111111
     },
     {
       "validatorIndex": 3,
       "pqcAddress": "0x80c1cd3f9b91ce02aa76ee5cf27ef1a010f0bb46",
       "algorithm": "ML-DSA-87",
-      "latestBlock": "0x7c1980",
-      "latestHash": "0xb2c63c162a11d473fbf982d169d95d78d823c29cce440415a0fe62c4a7b71da9",
-      "attestationsInCurrentLog": 836,
+      "latestBlock": "0x7c1aaf",
+      "latestHash": "0x4e6deb8df47da16f2db3f5a76f61a5a0f1e50b7b2b71273f87d6448b344fedfb",
+      "attestationsInCurrentLog": 1139,
       "chainId": 1111111
     },
     {
       "validatorIndex": 4,
       "pqcAddress": "0xbbf2f20486d3e8f305a3a72a3c78230d2a498fd5",
       "algorithm": "ML-DSA-87",
-      "latestBlock": "0x7c197f",
-      "latestHash": "0x9ef03997a5538d0723f6a5e469671835d8fdf5c9e8b6ab845c75e073856f1eb8",
-      "attestationsInCurrentLog": 820,
+      "latestBlock": "0x7c1aaf",
+      "latestHash": "0x4e6deb8df47da16f2db3f5a76f61a5a0f1e50b7b2b71273f87d6448b344fedfb",
+      "attestationsInCurrentLog": 1124,
       "chainId": 1111111
     }
   ]
