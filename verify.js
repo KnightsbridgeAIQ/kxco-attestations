@@ -24,8 +24,8 @@
  *   2: could not fetch feed, keys, registry or RPC
  */
 
-import { ml_dsa65, ml_dsa87 } from '@noble/post-quantum/ml-dsa'
-import { keccak_256 } from '@noble/hashes/sha3'
+import { ml_dsa65, ml_dsa87 } from '@noble/post-quantum/ml-dsa.js'
+import { keccak_256 } from '@noble/hashes/sha3.js'
 import { buildMessage, hexToBytes, bytesToHex } from './message.js'
 import { createReadStream, readFileSync } from 'fs'
 import { createGunzip, gunzipSync } from 'zlib'
@@ -148,7 +148,7 @@ function checkRotation(all, m) {
   const sig = hexToBytes(strip0x(String(m.signature.value)))
   if (sig.length !== prev.set.signatureLength) throw new Error(`${where}: signature is the wrong size for ${prev.set.label}`)
   const bytes = new TextEncoder().encode(canonicalize({ ...m, signature: { ...m.signature, value: '' } }))
-  if (!prev.set.impl.verify(prev.publicKey, bytes, sig)) throw new Error(`${where}: the outgoing key's signature does not verify`)
+  if (!prev.set.impl.verify(sig, bytes, prev.publicKey)) throw new Error(`${where}: the outgoing key's signature does not verify`)
   return `${m.previousKid} (${prev.set.label}) -> ${m.newKid} (${next.set.label})`
 }
 
@@ -326,7 +326,7 @@ async function main() {
 
     // 4. Signature verify, with the key's own parameter set
     const sig = new Uint8Array(hexToBytes(String(signatureHex).slice(2)))
-    if (sig.length === key.set.signatureLength && key.set.impl.verify(key.publicKey, expectedMessage, sig)) {
+    if (sig.length === key.set.signatureLength && key.set.impl.verify(sig, expectedMessage, key.publicKey)) {
       passed++
       perKey.set(key.pqcAddress, [key.set.label, (perKey.get(key.pqcAddress)?.[1] || 0) + 1])
     } else {

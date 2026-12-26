@@ -6,7 +6,7 @@
  * Message = keccak256( chainId(4 BE) || blockNumber(8 BE) || blockHash(32) )
  */
 
-import { keccak_256 } from '@noble/hashes/sha3'
+import { keccak_256 } from '@noble/hashes/sha3.js'
 
 export function buildMessage(chainId, blockNumber, blockHash) {
   const buf = new Uint8Array(44)  // 4 + 8 + 32

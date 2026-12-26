@@ -12,7 +12,7 @@ If any of those disagree, this verifier flags it.
 
 ## What you need
 
-- Node.js 22+
+- Node.js 22.12+
 - A feed: the rolling window in `attestations/kxco-attestations-node<N>-latest.ndjson`, or a full day from the repository's releases (`node<N>-<date>.ndjson.gz`)
 - The key history: `attestations/validator-keys.json`
 - An Armature RPC URL. Both verifiers use KXCO's public one, `https://api.purse.kxco.ai/rpc/armature`, unless you pass another with `--rpc`.
